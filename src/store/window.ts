@@ -32,7 +32,7 @@ const useWindowStore = create(
       set((state) => {
         const win = state.windows[windowKey];
         if (!win) return;
-        win.isOpen = true;
+        win.isOpen = false;
         win.zIndex = INITIAL_Z_INDEX;
         win.data = null;
       }),
